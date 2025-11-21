@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "home work and tergul to the exam", "home work and tergul to the exam.csproj", "{756D3308-2C50-49A0-AB76-5601B3174F34}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{756D3308-2C50-49A0-AB76-5601B3174F34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{756D3308-2C50-49A0-AB76-5601B3174F34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{756D3308-2C50-49A0-AB76-5601B3174F34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{756D3308-2C50-49A0-AB76-5601B3174F34}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AA71D95B-6260-4E29-A8D4-48D4483FFBC9}
+	EndGlobalSection
+EndGlobal

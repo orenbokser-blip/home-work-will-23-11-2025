@@ -1,0 +1,8 @@
+C:\Users\orenb\Downloads\home work and tergul to the exam\bin\Debug\home work and tergul to the exam.exe.config
+C:\Users\orenb\Downloads\home work and tergul to the exam\bin\Debug\home work and tergul to the exam.exe
+C:\Users\orenb\Downloads\home work and tergul to the exam\bin\Debug\home work and tergul to the exam.pdb
+C:\Users\orenb\Downloads\home work and tergul to the exam\obj\Debug\home work and tergul to the exam.csproj.AssemblyReference.cache
+C:\Users\orenb\Downloads\home work and tergul to the exam\obj\Debug\home work and tergul to the exam.csproj.CoreCompileInputs.cache
+C:\Users\orenb\Downloads\home work and tergul to the exam\obj\Debug\home work and tergul to the exam.exe
+C:\Users\orenb\Downloads\home work and tergul to the exam\obj\Debug\home work and tergul to the exam.pdb
+C:\Users\orenb\Downloads\home work and tergul to the exam\obj\Debug\home work and tergul to the exam.exe.config
